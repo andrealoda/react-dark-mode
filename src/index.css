@@ -1,0 +1,10 @@
+@import url('bootstrap');
+@import url('bootstrap-icons');
+
+* {
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+
